@@ -35,6 +35,9 @@ configurations.all {
         if (requested.group == "org.jsoup") {
             useVersion("1.23.2")
         }
+        if (requested.group == "io.projectreactor" && requested.name == "reactor-core") {
+            useVersion("3.8.7")
+        }
     }
 }
 
