@@ -25,6 +25,7 @@ ext["logback.version"] = "1.5.34"
 ext["micrometer.version"] = "1.16.6"
 ext["freemarker.version"] = "2.3.35"
 ext["netty.version"] = "4.2.17.Final"
+ext["reactor-bom.version"] = "2025.0.7"
 ext["spring-framework.version"] = "7.0.9"
 
 configurations.all {
